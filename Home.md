@@ -37,8 +37,3 @@ Frequent actor-director collaborations
 
 Best performing directors
 
-
-📝 Author
-Guru Sundar
-Passionate about SQL and Data Engineering.
-Let’s connect on [LinkedIn](https://linkedin.com/in/your-profile)
